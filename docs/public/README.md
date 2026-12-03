@@ -1,6 +1,6 @@
 # Public Documentation
 
-This directory contains the public design and future adoption guidance for EnerBy SuperSkills. The project is currently **documentation only**; no reusable workflows or registry packages have been released.
+This directory contains the public design and future adoption guidance for Universal CI/CD. The project is currently **documentation only**; no reusable workflows or registry packages have been released.
 
 ## Document map
 

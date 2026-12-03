@@ -36,6 +36,6 @@ Suppressions must be narrow and include a reason. A clean scan with broad or une
 
 Use private vulnerability reporting when enabled on the repository:
 
-[Report a vulnerability privately](https://github.com/enerBydev/enerBySuperSkills/security/advisories/new)
+[Report a vulnerability privately](https://github.com/enerBydev/universal-ci-cd/security/advisories/new)
 
 Do not open a public issue for an exploitable vulnerability. Include the affected ref, reproduction steps, impact, and a sanitized proof of concept. Never attach real credentials or private documents.

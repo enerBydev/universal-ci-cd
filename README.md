@@ -1,8 +1,10 @@
-# EnerBy SuperSkills
+# Universal CI/CD
 
 **Universal CI/CD engineering system — currently in the documentation and design phase.**
 
-EnerBy SuperSkills is being designed as a versioned collection of reusable GitHub Actions workflows, repository policies, ecosystem adapters, and operational guidance. Its purpose is to provide a secure, reproducible, and progressively adoptable CI/CD baseline across multiple technology stacks.
+Universal CI/CD is being designed as a versioned collection of reusable GitHub Actions workflows, repository policies, ecosystem adapters, and operational guidance. Its purpose is to provide a secure, reproducible, and progressively adoptable CI/CD baseline across multiple technology stacks.
+
+This is an independent project within the broader **EnerBy SuperSkills** collection; it is not the collection root.
 
 > **Status:** documentation only. No reusable workflow, CLI, template, release, or registry package is currently shipped. Examples in the documentation are design contracts, not executable capabilities yet.
 
@@ -36,12 +38,12 @@ These are **design targets**, not current claims of adapter support.
 - [Security model](docs/public/security.md)
 - [Roadmap](docs/public/roadmap.md)
 
-Private engineering documents live in [`enerBydev/enerBySuperSkills-docs`](https://github.com/enerBydev/enerBySuperSkills-docs), linked at `docs/internal`. They include ADRs, detailed implementation stages, acceptance matrices, threat models, ecosystem runbooks, and release-recovery procedures. Access to that private repository is required to read or update the submodule.
+Private engineering documents live in [`enerBydev/universal-ci-cd-docs`](https://github.com/enerBydev/universal-ci-cd-docs), linked at `docs/internal`. They include ADRs, detailed implementation stages, acceptance matrices, threat models, ecosystem runbooks, and release-recovery procedures. Access to that private repository is required to read or update the submodule.
 
 ## Repository layout
 
 ```text
-enerBySuperSkills/
+universal-ci-cd/
 ├── README.md
 └── docs/
     ├── public/       # Public architecture and adoption guidance

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-EnerBy SuperSkills is designed as a **CI/CD control plane**, not as a runtime application framework. Consumers should be able to adopt a small initial workflow and progressively enable quality, security, packaging, and publication capabilities without copying an opaque monolith.
+Universal CI/CD is designed as a **CI/CD control plane**, not as a runtime application framework. Consumers should be able to adopt a small initial workflow and progressively enable quality, security, packaging, and publication capabilities without copying an opaque monolith.
 
 The design has four layers:
 
@@ -51,7 +51,7 @@ The preferred distribution mechanism is a **versioned GitHub repository of reusa
 # Illustrative future caller contract; not currently implemented.
 jobs:
   ci:
-    uses: enerBydev/enerBySuperSkills/.github/workflows/ci-node.yml@<reviewed-ref>
+    uses: enerBydev/universal-ci-cd/.github/workflows/ci-node.yml@<reviewed-ref>
     with:
       ecosystem: nuxt
       node-version: "22"

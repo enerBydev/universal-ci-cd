@@ -1,6 +1,6 @@
 # GitFlow
 
-EnerBy SuperSkills adopts the GitFlow model validated during the preceding repository hardening work. The model is designed for reviewed releases, not continuous deployment from every integration commit.
+Universal CI/CD adopts the GitFlow model validated during the preceding repository hardening work. The model is designed for reviewed releases, not continuous deployment from every integration commit.
 
 ## Branch responsibilities
 

@@ -11,7 +11,7 @@
 
 ## Versioned public contract
 
-A major version of EnerBy SuperSkills represents the reusable-workflow contract: input names, required secrets, produced checks, output artifacts, and compatibility guarantees. Breaking changes include:
+A major version of Universal CI/CD represents the reusable-workflow contract: input names, required secrets, produced checks, output artifacts, and compatibility guarantees. Breaking changes include:
 
 - Removing or renaming a required input.
 - Changing an existing optional job into a required job without a migration path.
